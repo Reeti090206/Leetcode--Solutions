@@ -2,7 +2,6 @@
 # Keep only elements with odd frequencies because even occurrences cancel out.
 # Sort the remaining elements in ascending order and return them.
 
-
 class Solution(object):
     def toggleLightBulbs(self, bulbs):
         freq =  {}
