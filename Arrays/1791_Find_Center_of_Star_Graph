@@ -1,0 +1,9 @@
+class Solution(object):
+    def findCenter(self, edges):
+       
+        set1 = set(edges[0])
+
+        for node in edges[1]:
+          if node in set1:
+            return node
+
